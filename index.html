@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-Ao">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Article preview component</title>
+  <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+
+<main class="caixa">
+
+  <figure class="imagem">
+
+    <img src="images/drawers.jpg" alt="moveis com decoração">
+  </figure>   
+  
+  <article class="conteudo">
+    <h1>Transforme completamente o aspeto e a
+    <span>atmosfera da sua casa adicionando estes maravilhosos toques</span>
+    <span>especiais aos móveis.</span></h1>
+    
+    <p class="pequeno">Já esteve numa divisão com a sensação de que faltava algo? Talvez ele parecesse um pouco vazio e sem graça. Tenho algumas dicas simples para o ajudar a deixar qualquer ambiente com uma sensação de plenitude.</p>
+    
+    <div class="compartilhar"> 
+      
+ 
+    <img src="images/avatar-michelle.jpg" alt="imagem do avata de Michelle">
+        
+      
+        <div class="informacao"> 
+          <p class="nome">Michelle Appleton</p>
+
+            <p class="mes">28 de junho de 2020</p>
+          </div>
+          
+        <button class="icone" onclick="toggleShare()">
+          <img src="images/icon-share.svg" alt="icone de compart.">
+        </button> 
+        <div class="icon-share" id="icon-share">
+          <span>share</span>
+
+          <aside>
+            <a href="#">
+              <img src="images/icon-facebook.svg" alt="facebook">
+            </a>
+            <a href="#">
+              <img src="images/icon-pinterest.svg" alt="pinterest.">
+            </a>
+            <a href="#">
+              <img src="images/icon-twitter.svg" alt="twitter">
+            </a>
+          </aside>
+          
+              <a href="#"  onclick="toggleShare()" class="segundo">
+                <img src="images/icon-share.svg" alt="" >
+              </a>
+        </div>
+        
+    </div>
+  </article>
+</main>
+   <script src="interacao.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --principal: rgb(212, 217, 223);
+    --destaque: rgb(236, 242, 248);
+    --cor1: rgb(109, 127, 151);
+    --cor2: rgb(158, 175, 194);
+    --cor3: rgb(72, 85, 106);
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    min-height: 100vh;
+    background: var(--principal);
+  
+}
+
+.caixa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background: var(--destaque);
+
+    border-radius: 10px;
+    overflow: visible;
+    width: 100%;
+    max-width:  1024px;
+}
+
+.conteudo{
+    display: block;
+    line-height: 1.3;
+
+    width: 100%;
+    padding: 35px;
+    
+}
+
+ h1{
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--cor3);
+}
+
+
+.conteudo .pequeno{
+    margin-bottom: 20px;
+    color: var(--cor1);
+}
+
+.imagem{
+   width: 100%;
+   align-self: stretch;
+}
+
+.imagem img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   border-radius: 10px 0px 0px 10px;
+}
+
+
+.compartilhar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+}
+
+.compartilhar > img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nome{
+    font-weight: bold;
+   color: var(--cor3);
+}
+
+.mes{
+    font-size: 0.7em;
+    color: var(--cor1);
+}
+
+.icone{
+    margin-left: auto;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.icone:focus{
+    outline: 2px solid var(--cor1);
+}
+
+.icone img{
+    width: 20px;
+    height: 20px;
+}
+
+.icon-share{
+    position: absolute;
+    right: 0;
+    bottom: 60px;
+    
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    
+    width: 235px;
+    height: 53px;
+    border-radius: 10px;
+    background-color: hsl(217, 19%, 35%);
+    transform: translateX(42%);
+}
+.icon-share aside{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+     }
+
+
+.icon-share span{
+    color: hsl(212, 23%, 69%);
+    letter-spacing: 5px;
+    font-size: 16px;
+}
+
+.icon-share img{
+    width: 25px;
+    height: 25px;
+}
+
+.icon-share::after{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #48556A;
+}
+
+.icon-share.ativo{
+    display: flex;
+}
+
+
+.segundo{
+    display: none;
+    background-color: var(--principal);
+    padding: 5px;  
+    border-radius: 50%; 
+}
+.segundo img{
+    width: 20px;
+    height: 20px;
+
+}
+
+@media (max-width: 768px) {
+    .caixa{
+        flex-direction: column;
+        width: 90%;
+        max-width: 640px;
+        overflow: hidden;
+    }
+
+    .imagem{
+        width: 100%;
+        height: 250px;
+    }
+
+    .imagem > img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 0;
+    }
+
+    .icon-share{
+        bottom: -40px;
+        left: -35px;
+        
+        width: 90vw;
+        height: 90px;
+        border-radius: 0;
+        
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        transform: translateX(0%);
+    }
+    
+    .segundo{
+        display: flex;
+    }
+
+
+    .icon-share::after{
+        display: none;
+    }
+}
